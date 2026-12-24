@@ -1,12 +1,12 @@
 # Notavi
 
-Recordatorios para Android, sencillos y sin anuncios. Los escribes o los dictas, y el móvil te avisa a la hora o con la antelación que quieras. Ocupa unos **75 KB**.
+Recordatorios para Android, sencillos y sin anuncios. Los escribes o los dictas, y el móvil te avisa a la hora o con la antelación que quieras. Ocupa unos **85 KB**.
 
 **[Descargar la última versión](../../releases/latest)** · Android 13 o superior
 
 ## Qué ofrece
 
-- **Dictado**: toca el micrófono y dilo como te salga. Lo apunta solo, y puedes deshacerlo o cambiarlo.
+- **Dictado**: toca el micrófono y dilo como te salga. Lo apunta solo, y puedes deshacerlo o cambiarlo. Funciona sin conexión, y en Ajustes eliges cuánto espera cuando te callas.
   - «Jueves 31 de diciembre a las 23:59 preparar las uvas con sonido»
   - «Avísame en 10 minutos de tender la ropa»
   - «El lunes a las 9 examen, avísame el día antes a las 8 de la tarde y una hora antes»
@@ -21,7 +21,7 @@ Los avisos no se repiten: si dices «todos los lunes», apunta solo el próximo 
 ## Privacidad
 
 - Tus avisos se guardan en el móvil. Pueden ir en la copia de seguridad de Android, si la tienes activada. Sin anuncios, sin cuenta y sin rastreo.
-- Al dictar, tu voz la pasa a texto el dictado de Google que trae el móvil, que puede enviarla a sus servidores.
+- Al dictar, tu voz se pasa a texto dentro del móvil y no sale de él. Solo si eliges el dictado de Google en Ajustes puede ir a sus servidores.
 - Notavi solo se conecta a internet cuando pulsas «Buscar actualización», para mirar si hay una versión nueva en GitHub y descargarla. No envía tus avisos.
 
 ## Instalar y actualizar
@@ -37,7 +37,7 @@ Para actualizarla, pulsa **Ajustes > Buscar actualización**. Se instala encima 
 
 - **Notificaciones** y **alarma exacta**: para avisarte a la hora justa. Unas horas antes de un aviso verás el icono de una alarma en la barra de estado.
 - **Arrancar con el móvil**: para volver a programar los avisos al encenderlo.
-- **Micrófono**: solo mientras dictas.
+- **Micrófono**: solo mientras dictas. La primera vez puede que el móvil tenga que descargar el español para dictar.
 - **Internet e instalar apps**: solo para «Buscar actualización». La primera vez, Android te pide permitir que instale apps.
 
 Este repositorio solo guarda las versiones publicadas (APK).
