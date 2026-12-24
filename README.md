@@ -9,10 +9,11 @@ Recordatorios para Android, sencillos y sin anuncios. Los escribes o los dictas,
 - **Dictado**: toca el micrófono y dilo como te salga. Lo apunta solo, y puedes deshacerlo o cambiarlo.
   - «Jueves 31 de diciembre a las 23:59 preparar las uvas con sonido»
   - «Avísame en 10 minutos de tender la ropa»
-  - «El lunes a las 9 examen, avísame un día antes»
+  - «El lunes a las 9 examen, avísame el día antes a las 8 de la tarde y una hora antes»
 - **Panel** con tu próximo aviso y, debajo, solo los meses que tienen algo, con sus días y sus horas.
 - **Con hora o de todo el día**, y con la antelación que quieras: minutos, horas, días o semanas.
-- **Con o sin sonido**. Si no dices nada, sin sonido.
+- **Varios recordatorios** para lo mismo: por ejemplo, el día antes por la tarde, ese mismo día a las 9:00 y a su hora.
+- **Con o sin sonido**. Si no dices nada, sin sonido; en Ajustes puedes cambiar lo que va por defecto.
 - **Desde la notificación** puedes darlo por hecho o pedir que te avise otra vez en 10 minutos o en 1 hora.
 
 Los avisos no se repiten: si dices «todos los lunes», apunta solo el próximo y te lo dice.
@@ -28,7 +29,7 @@ Los avisos no se repiten: si dices «todos los lunes», apunta solo el próximo 
 1. Descarga el APK de la [última versión](../../releases/latest) desde el móvil.
 2. Ábrelo y, si Android lo pide, permite instalar apps de esa fuente. Si Play Protect pregunta, puedes dejar que analice la app.
 3. Abre la app, permite las notificaciones y, cuando te lo ofrezca, que funcione en segundo plano: así ningún aviso llega tarde.
-4. En móviles OPPO, OnePlus y realme, mira también **Ajustes** dentro de la app: explica cómo activar el inicio automático.
+4. En móviles OPPO, OnePlus y realme, mira también **Ajustes** dentro de la app: explica cómo permitir la actividad en segundo plano y el inicio automático.
 
 Para actualizarla, pulsa **Ajustes > Buscar actualización**. Se instala encima y no se pierde ningún aviso.
 
