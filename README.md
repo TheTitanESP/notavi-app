@@ -29,7 +29,7 @@ Notas y avisos para Android, sencillos y sin anuncios. Los escribes o los dictas
 
 ### Lo privado y la copia
 
-- **Candado**: mantén pulsado un aviso, un cuaderno o una nota y hazlo privado. Se ve con la huella o la contraseña del móvil, y sus notificaciones solo dicen «Aviso privado».
+- **Candado**: mantén pulsado un aviso, un cuaderno o una nota y hazlo privado. Para verlo, toca «Ver lo privado» en Ajustes y pon la huella o la contraseña del móvil. Sus notificaciones solo dicen «Aviso privado».
 - **Copia en tu Google Drive**, si la activas en Ajustes: tus avisos y notas vuelven al reinstalar o en otro móvil.
 
 ## Privacidad
